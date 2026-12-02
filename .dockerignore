@@ -1,0 +1,31 @@
+# compiled output
+.vscode
+/node_modules
+
+# code formatter
+.eslintrc
+.eslintignore
+.editorconfig
+.huskyrc
+.lintstagedrc.json
+.prettierrc
+
+# test
+jest.config.js
+
+# docker
+Dockerfile
+docker-compose.yml
+
+# build output & logs
+/dist
+/logs
+/coverage
+
+# env
+.env.*.local
+
+# git
+.git
+.gitignore
+.github
