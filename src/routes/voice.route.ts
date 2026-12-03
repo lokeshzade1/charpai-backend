@@ -36,6 +36,7 @@ class VoiceRoute implements Routes {
     this.router.get(`${this.path}/menu`, this.voiceController.getMenu);
     this.router.post(`${this.path}/learn-alias`, this.voiceController.confirmAlias);
     this.router.post(`${this.path}/bills`, this.voiceController.createBill);
+    this.router.get(`/health`, this.voiceController.health);
   }
 }
 

@@ -167,6 +167,10 @@ class VoiceController {
       next(error);
     }
   };
+
+  public health = async (_req: Request, res: Response, _next: NextFunction): Promise<void> => {
+    res.status(200).json({ success: true, status: 'UP', timestamp: new Date() });
+  };
 }
 
 export default VoiceController;
